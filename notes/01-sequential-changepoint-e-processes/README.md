@@ -67,6 +67,8 @@ Because $\tanh(\cdot)$ is odd and bounded in $(-1, 1)$, $E_t$ is valid across th
 
 ---
 
+Reference C++20 zero-allocation implementation: [seq-change-conformal](Borod-Research/seq-change-conformal).
+
 ### References
 1. Page, E. S. (1954). *Continuous inspection schemes*. Biometrika, 41(1/2), 100–115.
 2. Lorden, G. (1971). *Procedures for reacting to a change in distribution*. Annals of Mathematical Statistics, 42(6), 1897–1908.
