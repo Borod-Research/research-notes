@@ -10,7 +10,7 @@ Each note pairs rigorous mathematical formulation (from first principles) with c
 
 | ID | Title & Core Topic | Mathematical Foundations | Artifacts |
 | :--- | :--- | :--- | :--- |
-| **01** | **[From Classical CUSUM to Anytime-Valid E-Processes](./notes/01-sequential-changepoint-e-processes/)** | Likelihood Ratios, Supermartingales, Ville's Inequality | `Markdown/LaTeX` · `Python` |
+| **01** | **[From Classical CUSUM to Nonparametric E-Detectors](./notes/01-sequential-changepoint-e-processes/)** | E-Detectors: Likelihood Ratios, Supermartingales, E-Detectors, Ville's Inequality | `Markdown/LaTeX` · `Python` |
 
 ---
 
